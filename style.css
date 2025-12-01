@@ -289,91 +289,7 @@ h2::after {
   }
 }
 
-/* ==================== CV DOWNLOAD SECTION ==================== */
-.cv-download {
-  margin-top: 3rem;
-  opacity: 0;
-  animation: fadeInUp 1s ease forwards 1.2s;
-}
 
-.cv-download-text {
-  color: var(--gray-text);
-  font-size: 1rem;
-  margin-bottom: 1rem;
-  font-weight: 500;
-}
-
-.cv-buttons {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.cv-btn {
-  padding: 0.75rem 2rem;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.95rem;
-  transition: var(--transition-smooth);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  border: 2px solid transparent;
-  position: relative;
-  overflow: hidden;
-}
-
-.cv-btn i {
-  font-size: 1.2rem;
-}
-
-.cv-btn::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 0;
-  height: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
-  transform: translate(-50%, -50%);
-  transition: width 0.6s, height 0.6s;
-}
-
-.cv-btn:hover::before {
-  width: 300px;
-  height: 300px;
-}
-
-.cv-pdf {
-  background: linear-gradient(135deg, #e74c3c, #c0392b);
-  color: white;
-  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
-}
-
-.cv-pdf:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-.cv-word {
-  background: linear-gradient(135deg, #2980b9, #1f5f8b);
-  color: white;
-  box-shadow: 0 4px 15px rgba(41, 128, 185, 0.3);
-}
-
-.cv-word:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(41, 128, 185, 0.5);
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-.cv-btn:active {
-  transform: translateY(-1px);
-}
 /* ==================== SECTIONS ==================== */
 section {
   padding: var(--section-padding);
@@ -465,12 +381,7 @@ section {
   color: var(--primary-color);
 }
 
-.about-cv-download {
-  display: flex;
-  gap: 1rem;
-  margin-top: 2rem;
-  flex-wrap: wrap;
-}
+
 /* ==================== SKILLS SECTION ==================== */
 .skills-grid {
   display: grid;
